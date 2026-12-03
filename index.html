@@ -48,7 +48,7 @@
         </h1>
         <p class="text-blue-100 text-sm sm:text-base max-w-2xl">
           Download official builds for <strong>Android (.apk)</strong>, <strong>iPhone / iPad (.ipa)</strong>,
-          <strong>Kali Linux (.deb)</strong>, and <strong>Windows 10 (.exe)</strong> — packed with all 100 bilingual English + Hindi offline tools. <strong>AFTER PAYMENT SEND UTR ON +91 8619367528 WHATSAPP ONLY OR ANKITGOTHWAL1972@GMAIL.COM FOR PAYMENT VERIFICATION</strong>
+          <strong>Kali Linux (.deb)</strong>, and <strong>Windows 10 (.exe)</strong> — packed with all 100 bilingual English + Hindi offline tools.
         </p>
         <div class="flex flex-wrap gap-3 pt-1">
           <a href="#downloads" class="px-5 py-2.5 rounded-xl bg-white text-blue-900 font-bold text-sm shadow hover:bg-blue-50 transition">
@@ -118,23 +118,67 @@
     </section>
 
     <!-- Plans & UPI Section -->
-    <section id="plans" class="bg-slate-900 text-white rounded-2xl p-6 sm:p-8 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
-      <div class="space-y-2 max-w-2xl">
-        <div class="text-xs font-bold uppercase tracking-wider text-teal-300">Simple &amp; Fair Family Licensing</div>
-        <h2 class="text-2xl font-extrabold">100 Free Uses Included • Lifetime Unlock ₹149</h2>
-        <p class="text-sm text-slate-300">
-          Every build starts with <strong>100 free uses</strong>. Upgrade anytime via UPI (<span class="font-mono text-teal-300">9784209174@fam</span>) or enter an AnkitG activation voucher inside the app: 6M (₹15) • 1Y (₹25) • 2Y (₹50) • 3Y (₹60) • 5Y (₹90) • Lifetime (₹149).<strong>AFTER PAYMENT SEND THE UTR ON +91 8619367528 WHATSAPP ONLY OR ANKITGOTHWAL1972@GMAIL.COM FOR PAYMENT VERIFICATION</strong>
-        </p>
-      </div>
-      <div class="flex flex-wrap items-center gap-3 bg-white/10 border border-white/15 rounded-xl p-4">
-        <div>
-          <div class="text-[11px] text-slate-300 uppercase">Official UPI ID</div>
-          <div class="font-mono font-bold text-lg text-teal-300">9784209174@fam</div>
+    <section id="plans" class="bg-slate-900 text-white rounded-2xl p-6 sm:p-8 space-y-6">
+      <div class="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+        <div class="space-y-2 max-w-2xl">
+          <div class="text-xs font-bold uppercase tracking-wider text-teal-300">Simple &amp; Fair Family Licensing</div>
+          <h2 class="text-2xl font-extrabold">100 Free Uses Included • Lifetime Unlock ₹149</h2>
+          <p class="text-sm text-slate-300">
+            Every build starts with <strong>100 free uses</strong>. Pay via UPI (<span class="font-mono text-teal-300">9784209174@fam</span>) and submit your 12-digit UTR below to receive your activation voucher: 6M (₹15) • 1Y (₹25) • 2Y (₹50) • 3Y (₹60) • 5Y (₹90) • Lifetime (₹149).
+          </p>
         </div>
-        <button id="copyUpiBtn" type="button" class="px-4 py-2 rounded-lg bg-teal-500 hover:bg-teal-400 text-slate-950 font-bold text-sm transition">
-          Copy UPI
-        </button>
+        <div class="flex flex-wrap items-center gap-3 bg-white/10 border border-white/15 rounded-xl p-4">
+          <div>
+            <div class="text-[11px] text-slate-300 uppercase">Official UPI ID</div>
+            <div class="font-mono font-bold text-lg text-teal-300">9784209174@fam</div>
+          </div>
+          <button id="copyUpiBtn" type="button" class="px-4 py-2 rounded-lg bg-teal-500 hover:bg-teal-400 text-slate-950 font-bold text-sm transition">
+            Copy UPI
+          </button>
+        </div>
       </div>
+
+      <form id="utrForm" class="bg-white/5 border border-white/15 rounded-2xl p-5 space-y-4">
+        <div class="text-sm font-bold text-teal-300">Already Paid? Submit UTR &amp; Get Voucher</div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
+          <div>
+            <label for="utrName" class="block text-xs text-slate-300 mb-1">Your Name</label>
+            <input id="utrName" type="text" placeholder="e.g. Rahul Sharma" class="w-full rounded-xl bg-slate-800 border border-slate-700 px-3 py-2 text-sm text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-teal-400" />
+          </div>
+          <div>
+            <label for="utrPlan" class="block text-xs text-slate-300 mb-1">Selected Plan</label>
+            <select id="utrPlan" class="w-full rounded-xl bg-slate-800 border border-slate-700 px-3 py-2 text-sm text-white focus:outline-none focus:ring-2 focus:ring-teal-400">
+              <option value="6 Months (₹15)">6 Months — ₹15</option>
+              <option value="1 Year (₹25)">1 Year — ₹25</option>
+              <option value="2 Years (₹50)">2 Years — ₹50</option>
+              <option value="3 Years (₹60)">3 Years — ₹60</option>
+              <option value="5 Years (₹90)">5 Years — ₹90</option>
+              <option value="Lifetime (₹149)" selected>Lifetime — ₹149</option>
+            </select>
+          </div>
+          <div>
+            <label for="utrPlatform" class="block text-xs text-slate-300 mb-1">Platform</label>
+            <select id="utrPlatform" class="w-full rounded-xl bg-slate-800 border border-slate-700 px-3 py-2 text-sm text-white focus:outline-none focus:ring-2 focus:ring-teal-400">
+              <option value="Android (.apk)">Android (.apk)</option>
+              <option value="iOS (.ipa)">iOS (.ipa)</option>
+              <option value="Kali Linux (.deb)">Kali Linux (.deb)</option>
+              <option value="Windows 10 (.exe)">Windows 10 (.exe)</option>
+            </select>
+          </div>
+          <div>
+            <label for="utrNumber" class="block text-xs text-slate-300 mb-1">12-Digit UTR / Ref No.</label>
+            <input id="utrNumber" type="text" placeholder="e.g. 432198765432" class="w-full rounded-xl bg-slate-800 border border-slate-700 px-3 py-2 text-sm font-mono text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-teal-400" />
+          </div>
+        </div>
+        <div class="flex flex-wrap gap-3">
+          <button type="submit" class="px-5 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-sm transition">
+            Send Payment Proof on WhatsApp
+          </button>
+          <button id="copyUtrMsgBtn" type="button" class="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white font-semibold text-sm transition">
+            Copy Payment Details
+          </button>
+        </div>
+      </form>
     </section>
 
   </main>
@@ -586,6 +630,32 @@
         copyText(item.sha256, `Copied ${item.ext} SHA-256`);
       }
     });    document.getElementById("toolSearchInput").addEventListener("input", renderTools);
+
+    function buildUtrMessage() {
+      const name = document.getElementById("utrName").value.trim();
+      const plan = document.getElementById("utrPlan").value;
+      const plat = document.getElementById("utrPlatform").value;
+      const utr = document.getElementById("utrNumber").value.trim();
+      if (!name || !utr) {
+        showToast("Please enter your Name and 12-digit UTR number", "err");
+        return null;
+      }
+      return `Hello AnkitG! I paid for AnkitG Family Tools.\nName: ${name}\nPlan: ${plan}\nPlatform: ${plat}\nUPI ID: 9784209174@fam\nUTR / Ref No: ${utr}\nPlease send my activation voucher.`;
+    }
+
+    document.getElementById("utrForm").addEventListener("submit", e => {
+      e.preventDefault();
+      const msg = buildUtrMessage();
+      if (!msg) return;
+      window.open(`https://wa.me/918619367528?text=${encodeURIComponent(msg)}`, "_blank", "noopener,noreferrer");
+      showToast("Opening WhatsApp with your UTR details!", "ok");
+    });
+
+    document.getElementById("copyUtrMsgBtn").addEventListener("click", () => {
+      const msg = buildUtrMessage();
+      if (msg) copyText(msg, "Copied payment proof message!");
+    });
+
     document.getElementById("copyUpiBtn").addEventListener("click", () => copyText("9784209174@fam", "Copied UPI ID: 9784209174@fam"));
     document.getElementById("modalCloseBtn").addEventListener("click", closeModal);
     document.getElementById("modalOverlay").addEventListener("click", e => {
